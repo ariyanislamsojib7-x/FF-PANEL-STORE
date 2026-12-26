@@ -1,42 +1,18 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#11142a"><meta name="description" content="Ariyan Panel Store — your digital marketplace.">
-<title>Ariyan Panel Store</title><link rel="stylesheet" href="/styles.css">
-</head>
-<body>
-<div class="topline"><span>✦ DIGITAL MARKETPLACE</span><span>Fast • Simple • Secure</span></div>
-<header class="header wrap">
-  <a class="brand" href="#"><span class="brandmark">A</span><span>ARIYAN <b>PANEL STORE</b><small>YOUR DIGITAL DESTINATION</small></span></a>
-  <nav><a href="#store">Store</a><a href="#activity">Activity</a><a href="#reviews">Reviews</a></nav>
-  <div class="head-actions"><span class="currency">৳ BDT</span><button class="btn ghost" id="accountBtn">Sign in</button><button class="menu" id="menuBtn">☰</button></div>
-</header>
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#087d24"><title>ARIYAN PANEL STORE</title><link rel="stylesheet" href="/styles.css"></head><body>
+<header class="top"><div class="brand"><span class="homeico">⌂</span><b>ARIYAN PANEL <strong>STORE</strong></b></div><div class="headright"><button id="botBtn">BOT</button><button id="loginBtn">LOGIN</button><button id="menuBtn">☰</button></div></header>
+<div class="ticker">🔥 Welcome to ARIYAN PANEL STORE • Fast service • Customer support available</div>
 <main>
-<section class="hero wrap">
- <div class="hero-copy"><div class="eyebrow"><i></i> THE NEXT-GEN DIGITAL STORE</div>
-  <h1>Everything digital.<br><em>One smart place.</em></h1>
-  <p>Discover useful digital products, bundles and subscriptions — with a smooth, simple shopping experience.</p>
-  <div class="hero-actions"><a class="btn primary" href="#store">Explore store <span>↗</span></a><a class="textlink" href="#activity">See latest activity →</a></div>
-  <div class="hero-proof"><div><b>01</b><span>Browse products</span></div><div><b>02</b><span>Place your order</span></div><div><b>03</b><span>Track progress</span></div></div>
- </div>
- <div class="hero-art"><div class="orb orb1"></div><div class="orb orb2"></div><div class="glass-card main-glass"><div class="glass-top"><span>✦ ARIYAN SELECT</span><span class="live"><i></i> ONLINE</span></div><div class="cube">A<span>+</span></div><div class="glass-title">Your next favorite<br><b>digital find.</b></div><div class="glass-bottom"><span>CURATED FOR YOU</span><b>✧ ✧ ✧</b></div></div><div class="float-tag tag-a">✦ <b>Fresh drops</b></div><div class="float-tag tag-b">↗ <b>Easy checkout</b></div></div>
+<section id="homePage" class="page active">
+<div class="hero"><div><small>WELCOME TO ARIYAN PANEL STORE</small><h1>YOUR PANEL<br><em>DESTINATION</em></h1><p>Browse products, submit orders and track your updates from one place.</p></div><div class="heroBadge">ARIYAN<br><b>STORE</b><span>✦ ✦ ✦</span></div></div>
+<div class="quickcats"><button data-cat="All" class="sel">ALL</button><button data-cat="NON ROOT">NON ROOT</button><button data-cat="ROOT">ROOT</button><button data-cat="DPI / VIP">DPI / VIP</button><button data-cat="More">MORE⌄</button></div>
+<div class="sectiontitle"><b>🔥 FEATURED PRODUCTS</b><input id="search" placeholder="Search product"></div><div id="products" class="products"><div class="loading">Loading products...</div></div>
+<div class="switchtabs"><button class="sel" data-tab="top">🏆 TOP BUYERS</button><button data-tab="recent">🧾 RECENT ORDERS</button><button data-tab="feedback">💬 FEEDBACKS</button></div><div id="socialList" class="socialList"><p>Top buyers and recent activity will appear here.</p></div>
 </section>
-<section class="ticker"><div>✦ DIGITAL PRODUCTS <span>✦</span> SIMPLE CHECKOUT <span>✦</span> CUSTOMER FIRST <span>✦</span> ARIYAN PANEL STORE <span>✦</span> DIGITAL PRODUCTS <span>✦</span></div></section>
-<section class="section wrap" id="store">
- <div class="section-head"><div><div class="eyebrow">THE COLLECTION</div><h2>Explore the <em>store.</em></h2><p>Find the right digital product for your needs.</p></div><div class="searchbox"><span>⌕</span><input id="search" placeholder="Search products..."></div></div>
- <div class="filters" id="filters"><button class="filter active" data-cat="All">All products</button><button class="filter" data-cat="Design Assets">Design Assets</button><button class="filter" data-cat="Software">Software</button><button class="filter" data-cat="Digital Bundle">Bundles</button><button class="filter" data-cat="Game Credits">Game Credits</button><button class="filter" data-cat="Subscriptions">Subscriptions</button></div>
- <div class="product-grid" id="products"><div class="loading">Loading products…</div></div>
-</section>
-<section class="section dark-section" id="activity"><div class="wrap"><div class="section-head"><div><div class="eyebrow">STORE PULSE</div><h2>Good things are <em>moving.</em></h2><p>Track your own orders after signing in.</p></div><button class="btn outline" id="ordersBtn">My orders ↗</button></div>
- <div class="activity-grid"><div class="activity-card"><span class="activity-icon">✧</span><div class="eyebrow">AVAILABLE PRODUCTS</div><b id="productCount">—</b><small>Currently listed in store</small></div><div class="activity-card"><span class="activity-icon">✓</span><div class="eyebrow">COMPLETED ORDERS</div><b id="orderCount">—</b><small>Confirmed completed orders</small></div><div class="activity-card featured-stat"><span class="activity-icon">♡</span><div class="eyebrow">BUILT AROUND YOU</div><b>Customer<br>first.</b><small>Clear order updates, every step.</small></div></div>
- <div class="orders-panel" id="ordersPanel" hidden><h3>Your order history</h3><div id="orderList"></div></div>
-</div></section>
-<section class="section wrap reviews" id="reviews"><div class="section-head"><div><div class="eyebrow">COMMUNITY NOTES</div><h2>Words from <em>customers.</em></h2><p>Only approved customer reviews are displayed.</p></div><button class="btn ghost" id="reviewBtn">Write a review +</button></div><div class="review-grid" id="reviewGrid"><div class="empty">No published reviews yet.</div></div></section>
-<section class="cta wrap"><div><div class="eyebrow">READY WHEN YOU ARE</div><h2>Find your next<br><em>digital essential.</em></h2></div><a class="btn light" href="#store">Browse products ↗</a><div class="cta-spark">✳</div></section>
+<section id="fundPage" class="page"><div class="pagehead">💳 ADD FUND</div><div class="panel"><div class="notice">● Instant Wallet Top-Up <span>SAFE PAYMENT</span></div><div class="switchtabs"><button class="sel">Add Money</button><button id="fundHistoryBtn">Deposit History</button></div><form id="fundForm"><label>Enter Deposit Amount</label><input name="amount" type="number" min="10" placeholder="৳ 100" required><div class="amounts"><button type="button" data-amount="100">৳100</button><button type="button" data-amount="200">৳200</button><button type="button" data-amount="500">৳500</button><button type="button" data-amount="1000">৳1000</button></div><label>Select Payment Method</label><select name="method"><option>bKash</option><option>Nagad</option><option>Rocket</option></select><label>Transaction ID</label><input name="transactionId" placeholder="Enter TrxID" required><button class="greenbtn">SUBMIT DEPOSIT REQUEST</button></form><p class="hint">Payment instructions are configured by the store administrator. Submit only a genuine transaction reference.</p></div></section>
+<section id="resetPage" class="page"><div class="pagehead">🔄 RESET ZONE</div><div class="panel"><h3>Reset Request</h3><p>Choose your purchased product and describe the reset issue. The support team will review your request.</p><form id="ticketForm"><label>Subject</label><input name="subject" placeholder="Reset request" required><label>Details</label><textarea name="message" rows="4" placeholder="Write your order ID and issue" required></textarea><button class="greenbtn">SUBMIT REQUEST</button></form></div></section>
+<section id="keyPage" class="page"><div class="pagehead">🔑 MY KEY</div><div class="panel"><div class="switchtabs"><button class="sel">My Key</button><button id="myOrdersBtn">My Orders</button></div><div id="keyContent">Sign in to view your order and delivery status.</div></div></section>
+<section id="accountPage" class="page"><div class="pagehead">👤 MY ACCOUNT</div><div class="panel accountbox"><div class="avatar">A</div><h2 id="accountName">Welcome to ARIYAN PANEL STORE</h2><p id="accountEmail">Sign in to access your account</p><div class="balance">AVAILABLE BALANCE <b>৳ 0</b></div><div class="accountlinks"><button data-action="orders">📦 MY ORDERS</button><button data-action="funds">💳 ADD FUND HISTORY</button><button data-action="tickets">🎫 SUPPORT TICKET</button><button data-action="review">⭐ SUBMIT FEEDBACK</button><button data-action="admin" id="adminLink" hidden>⚙️ ADMIN PANEL</button><button data-action="logout" id="logoutBtn" hidden>↪ LOGOUT</button></div></div></section>
+<section id="adminPage" class="page"><div class="pagehead">⚙️ ADMIN CONTROL PANEL</div><div class="adminTabs"><button data-admin="summary">Overview</button><button data-admin="products">Products</button><button data-admin="orders">Orders</button><button data-admin="funds">Deposits</button><button data-admin="users">Users</button><button data-admin="tickets">Tickets</button><button data-admin="settings">Settings</button></div><div id="adminContent" class="panel">Select a section.</div></section>
 </main>
-<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#"><span class="brandmark">A</span><span>ARIYAN <b>PANEL STORE</b><small>YOUR DIGITAL DESTINATION</small></span></a><span>© <span id="year"></span> Ariyan Panel Store. All rights reserved.</span><a href="mailto:support@example.com">Contact support</a></div></footer>
-<div class="modal" id="modal" aria-hidden="true"><div class="modal-box"><button class="close" id="closeModal">×</button><div id="modalContent"></div></div></div>
-<div class="toast" id="toast"></div>
-<script src="/app.js"></script>
-</body></html>
+<nav class="bottomnav"><button class="active" data-page="homePage">⌂<small>Home</small></button><button data-page="fundPage">＋<small>Add Fund</small></button><button data-page="resetPage">↻<small>Reset</small></button><button data-page="keyPage">▣<small>My Key</small></button><button data-page="accountPage">☻<small>Account</small></button></nav>
+<div id="modal" class="modal"><div class="modalbox"><button id="closeModal" class="x">×</button><div id="modalBody"></div></div></div><div id="toast" class="toast"></div><script src="/app.js"></script></body></html>
