@@ -37,3 +37,4 @@ CREATE TABLE IF NOT EXISTS reviews (
 );
 CREATE INDEX IF NOT EXISTS orders_user_idx ON orders(user_id, created_at DESC);
 CREATE INDEX IF NOT EXISTS products_active_idx ON products(active, created_at DESC);
+
