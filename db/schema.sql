@@ -1,1 +1,39 @@
-
+CREATE TABLE IF NOT EXISTS users (
+  id BIGSERIAL PRIMARY KEY,
+  name VARCHAR(80) NOT NULL,
+  email VARCHAR(180) UNIQUE NOT NULL,
+  password_hash TEXT NOT NULL,
+  role VARCHAR(20) NOT NULL DEFAULT 'customer',
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+CREATE TABLE IF NOT EXISTS products (
+  id BIGSERIAL PRIMARY KEY,
+  name VARCHAR(140) NOT NULL,
+  category VARCHAR(80) NOT NULL DEFAULT 'Digital',
+  description TEXT NOT NULL DEFAULT '',
+  price NUMERIC(12,2) NOT NULL CHECK (price >= 0),
+  old_price NUMERIC(12,2),
+  badge VARCHAR(40),
+  icon VARCHAR(12) NOT NULL DEFAULT '✦',
+  active BOOLEAN NOT NULL DEFAULT TRUE,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+CREATE TABLE IF NOT EXISTS orders (
+  id BIGSERIAL PRIMARY KEY,
+  user_id BIGINT NOT NULL REFERENCES users(id),
+  product_id BIGINT NOT NULL REFERENCES products(id),
+  amount NUMERIC(12,2) NOT NULL,
+  status VARCHAR(24) NOT NULL DEFAULT 'pending',
+  customer_note TEXT DEFAULT '',
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+CREATE TABLE IF NOT EXISTS reviews (
+  id BIGSERIAL PRIMARY KEY,
+  user_id BIGINT NOT NULL REFERENCES users(id),
+  rating INT NOT NULL CHECK (rating BETWEEN 1 AND 5),
+  message TEXT NOT NULL,
+  approved BOOLEAN NOT NULL DEFAULT FALSE,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+CREATE INDEX IF NOT EXISTS orders_user_idx ON orders(user_id, created_at DESC);
+CREATE INDEX IF NOT EXISTS products_active_idx ON products(active, created_at DESC);
