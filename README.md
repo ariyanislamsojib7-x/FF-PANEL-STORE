@@ -20,8 +20,8 @@ A responsive digital-products marketplace starter inspired by the broad storefro
 The database schema is applied automatically at startup. The first admin is created from `ADMIN_EMAIL` and `ADMIN_PASSWORD` if that email does not already exist. Change the initial password and keep secrets out of GitHub.
 
 ## Deploy on Render
-1. Push this folder to a new GitHub repository.
-2. In Render, create a Blueprint from that repository. The included `render.yaml` creates a web service and PostgreSQL database.
+1. Upload the CONTENTS of this ZIP (not the outer folder) to the root of a new GitHub repository.
+2. In Render, choose New → Blueprint and connect that repository. Render reads render.yaml from the repository root. The included `render.yaml` creates a web service and PostgreSQL database.
 3. Enter `ADMIN_EMAIL` and a strong `ADMIN_PASSWORD` when prompted.
 4. Deploy and open the generated URL. The service uses the Render database connection string automatically.
 
