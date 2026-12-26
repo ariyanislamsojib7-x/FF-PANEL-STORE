@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#11142a"><meta name="description" content="Ariyan Panel Store — your digital marketplace.">
+<title>Ariyan Panel Store</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="topline"><span>✦ DIGITAL MARKETPLACE</span><span>Fast • Simple • Secure</span></div>
+<header class="header wrap">
+  <a class="brand" href="#"><span class="brandmark">A</span><span>ARIYAN <b>PANEL STORE</b><small>YOUR DIGITAL DESTINATION</small></span></a>
+  <nav><a href="#store">Store</a><a href="#activity">Activity</a><a href="#reviews">Reviews</a></nav>
+  <div class="head-actions"><span class="currency">৳ BDT</span><button class="btn ghost" id="accountBtn">Sign in</button><button class="menu" id="menuBtn">☰</button></div>
+</header>
+<main>
+<section class="hero wrap">
+ <div class="hero-copy"><div class="eyebrow"><i></i> THE NEXT-GEN DIGITAL STORE</div>
+  <h1>Everything digital.<br><em>One smart place.</em></h1>
+  <p>Discover useful digital products, bundles and subscriptions — with a smooth, simple shopping experience.</p>
+  <div class="hero-actions"><a class="btn primary" href="#store">Explore store <span>↗</span></a><a class="textlink" href="#activity">See latest activity →</a></div>
+  <div class="hero-proof"><div><b>01</b><span>Browse products</span></div><div><b>02</b><span>Place your order</span></div><div><b>03</b><span>Track progress</span></div></div>
+ </div>
+ <div class="hero-art"><div class="orb orb1"></div><div class="orb orb2"></div><div class="glass-card main-glass"><div class="glass-top"><span>✦ ARIYAN SELECT</span><span class="live"><i></i> ONLINE</span></div><div class="cube">A<span>+</span></div><div class="glass-title">Your next favorite<br><b>digital find.</b></div><div class="glass-bottom"><span>CURATED FOR YOU</span><b>✧ ✧ ✧</b></div></div><div class="float-tag tag-a">✦ <b>Fresh drops</b></div><div class="float-tag tag-b">↗ <b>Easy checkout</b></div></div>
+</section>
+<section class="ticker"><div>✦ DIGITAL PRODUCTS <span>✦</span> SIMPLE CHECKOUT <span>✦</span> CUSTOMER FIRST <span>✦</span> ARIYAN PANEL STORE <span>✦</span> DIGITAL PRODUCTS <span>✦</span></div></section>
+<section class="section wrap" id="store">
+ <div class="section-head"><div><div class="eyebrow">THE COLLECTION</div><h2>Explore the <em>store.</em></h2><p>Find the right digital product for your needs.</p></div><div class="searchbox"><span>⌕</span><input id="search" placeholder="Search products..."></div></div>
+ <div class="filters" id="filters"><button class="filter active" data-cat="All">All products</button><button class="filter" data-cat="Design Assets">Design Assets</button><button class="filter" data-cat="Software">Software</button><button class="filter" data-cat="Digital Bundle">Bundles</button><button class="filter" data-cat="Game Credits">Game Credits</button><button class="filter" data-cat="Subscriptions">Subscriptions</button></div>
+ <div class="product-grid" id="products"><div class="loading">Loading products…</div></div>
+</section>
+<section class="section dark-section" id="activity"><div class="wrap"><div class="section-head"><div><div class="eyebrow">STORE PULSE</div><h2>Good things are <em>moving.</em></h2><p>Track your own orders after signing in.</p></div><button class="btn outline" id="ordersBtn">My orders ↗</button></div>
+ <div class="activity-grid"><div class="activity-card"><span class="activity-icon">✧</span><div class="eyebrow">AVAILABLE PRODUCTS</div><b id="productCount">—</b><small>Currently listed in store</small></div><div class="activity-card"><span class="activity-icon">✓</span><div class="eyebrow">COMPLETED ORDERS</div><b id="orderCount">—</b><small>Confirmed completed orders</small></div><div class="activity-card featured-stat"><span class="activity-icon">♡</span><div class="eyebrow">BUILT AROUND YOU</div><b>Customer<br>first.</b><small>Clear order updates, every step.</small></div></div>
+ <div class="orders-panel" id="ordersPanel" hidden><h3>Your order history</h3><div id="orderList"></div></div>
+</div></section>
+<section class="section wrap reviews" id="reviews"><div class="section-head"><div><div class="eyebrow">COMMUNITY NOTES</div><h2>Words from <em>customers.</em></h2><p>Only approved customer reviews are displayed.</p></div><button class="btn ghost" id="reviewBtn">Write a review +</button></div><div class="review-grid" id="reviewGrid"><div class="empty">No published reviews yet.</div></div></section>
+<section class="cta wrap"><div><div class="eyebrow">READY WHEN YOU ARE</div><h2>Find your next<br><em>digital essential.</em></h2></div><a class="btn light" href="#store">Browse products ↗</a><div class="cta-spark">✳</div></section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#"><span class="brandmark">A</span><span>ARIYAN <b>PANEL STORE</b><small>YOUR DIGITAL DESTINATION</small></span></a><span>© <span id="year"></span> Ariyan Panel Store. All rights reserved.</span><a href="mailto:support@example.com">Contact support</a></div></footer>
+<div class="modal" id="modal" aria-hidden="true"><div class="modal-box"><button class="close" id="closeModal">×</button><div id="modalContent"></div></div></div>
+<div class="toast" id="toast"></div>
+<script src="/app.js"></script>
+</body></html>
